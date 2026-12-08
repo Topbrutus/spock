@@ -1,0 +1,9 @@
+settings.json
+settings.tmp
+spock.log
+Parler/
+dit/
+vendor/
+__pycache__/
+*.wav
+*.tmp
